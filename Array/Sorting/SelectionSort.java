@@ -1,4 +1,4 @@
-package Sorting;
+package Array.Sorting;
 import java.util.*;
 public class SelectionSort {
     static void swap(int[] arr,int first,int second){

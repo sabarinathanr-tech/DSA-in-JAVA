@@ -1,3 +1,4 @@
+package Array.Searching;
 import java.util.*;
 public class Linearsearch {
 

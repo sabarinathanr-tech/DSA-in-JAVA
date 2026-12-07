@@ -1,4 +1,4 @@
-package SubArrays;
+package Array.SubArrays;
 import java.util.*;
 public class SubMatrices {
 

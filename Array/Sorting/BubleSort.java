@@ -1,4 +1,4 @@
-package Sorting;
+package Array.Sorting;
 import java.util.*;
 public class BubleSort {
     static void bubble(int[] arr){
