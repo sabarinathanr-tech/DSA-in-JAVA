@@ -1,6 +1,5 @@
 package Array.Searching;
-import java.util.Scanner;
-import java.util.Arrays;
+import java.util.*;
 
 public class BinarySearch{
 
