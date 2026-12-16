@@ -36,6 +36,10 @@ class Student{
 }
 
 public class Intro {
+
+    public static void greet(){
+        System.out.println("This is Sabari. Welcome!");
+    }
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
 

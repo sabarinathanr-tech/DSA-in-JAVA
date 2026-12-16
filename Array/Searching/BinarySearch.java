@@ -150,7 +150,7 @@ public class BinarySearch{
         //Binary Search 2D matrix
     static int[] binarySearch2D(int[][] matrix,int row,int cStart,int cEnd,int target){
         while(cStart<=cEnd){
-            int mid=cStart+(c   End-cStart)/2;
+            int mid=cStart+(cEnd-cStart)/2;
             if(matrix[row][mid]==target){
                 return new int[]{row,mid};
             }else if(matrix[row][mid]<target){

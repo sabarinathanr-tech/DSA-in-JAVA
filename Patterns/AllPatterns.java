@@ -3,6 +3,30 @@ package Patterns;
 import java.util.*;
 
 public class AllPatterns {
+
+    public static void packagePattern(int n){
+            
+            /* 
+
+            *
+            **
+            ***
+            ****
+            ****
+            ***
+            **
+            *
+            
+            */
+
+            for(int i=1;i<=(2*(n-1));i++){
+                int c=(i<n)?i:(2*n)-i-1;
+                for(int j=1;j<=c;j++){
+                    System.out.print("*");
+                }
+                System.out.println();
+            }
+    }
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         int n=5;
@@ -57,26 +81,7 @@ public class AllPatterns {
             System.out.println();
         } */
 
-            /* 
 
-            *
-            **
-            ***
-            ****
-            ****
-            ***
-            **
-            *
-            
-            */
-
-            /* for(int i=1;i<=(2*(n-1));i++){
-                int c=(i<n)?i:(2*n)-i-1;
-                for(int j=1;j<=c;j++){
-                    System.out.print("*");
-                }
-                System.out.println();
-            } */
             /* 
 
             * 
