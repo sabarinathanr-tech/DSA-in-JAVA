@@ -10,7 +10,7 @@ public class StaticBlock {
     static{             // ran once
         System.out.println("The class is loaded");
         b=a*5;
-    }
+    }   
 
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
