@@ -1,6 +1,6 @@
 package OOPS.Inheritance;
 
-public class BoxWeight extends Box{
+public class BoxWeight extends Box {
     double weight;
 
     BoxWeight(){
